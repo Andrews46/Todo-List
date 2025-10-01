@@ -1,0 +1,108 @@
+body{
+    font-family:sans-serif;
+    background:rgb(231, 208, 182);;
+    padding:20px;
+    margin:0px;
+}
+.section{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    
+}
+.title{
+    display: flex;
+   gap:70px;
+    /* text-align: center; */
+     color: #333;
+}
+.textDate{
+    border:none;
+    border-bottom:2px solid;
+    outline:none;
+     background:rgb(231, 208, 182);;
+}
+.container{
+    border:2px solid rgb(74, 73, 73);
+    border-radius:20px;
+    width: 600px;
+    min-height:300px;
+    
+    display:flex;
+   justify-content: space-around;
+   
+   padding:10px;
+   background:rgb(247, 170, 82);
+   margin-bottom:20px;
+}
+.date, 
+.todo{
+    /* border:2px solid lightgray; */
+     color: #333;
+    border-radius:20px;
+    width:400px;
+    min-height: 50px;
+    padding:5px 15px;
+    text-align:center;
+    margin: 0px;
+     /* background: #8e8b8b9c; */
+}
+.taskInput{
+    padding:10px;
+    border-radius:16px;
+    width:300px;
+     border: 1px solid #ccc;
+     margin:10px 0;
+      background:rgb(247, 170, 82);
+}
+.adBtn{
+    border:none;
+    padding:8px 12px;
+    background:white;
+    border-radius:16px;
+    gap:10px;
+    cursor:pointer;
+    background-color: #a5b8a6;
+}
+.adBtn:hover{
+    background-color: #50ff55;
+   
+}
+.taskList{
+    
+    padding:0;
+    margin:0;
+    margin-top:10px;
+}
+.taskList li{
+    background:rgb(219, 219, 219);
+    padding:8px 12px;
+    margin:6px 0px;
+    border:1px solid white;
+    border-radius:6px;
+    display: flex;
+    justify-content:space-between;
+    align-items:center;
+    word-wrap:break-word;
+    overflow-wrap: anywhere;
+    max-width:100%;
+}
+.taskList li button{
+    background: #333;
+    color:white;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    padding: 4px 8px;
+}
+
+.taskList li button:hover {
+  background: #c0392b;
+}
+.completed {
+  text-decoration: line-through;
+  color: #c0392b;
+}
+.numberH4{
+color:  #333;
+}
